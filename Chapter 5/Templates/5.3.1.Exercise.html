@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let test1=parseInt(prompt("Give the your test result!"));
+        let test2=parseInt(prompt("Give the your test result!"));
+        let test3=parseInt(prompt("Give the your test result!"));
+
+        let max=Math.max(test1,test2,test3);
+        let min=Math.min(test1,test2,test3);
+        let sum=(test1+test2+test3);
+        let middle=(sum-min-max) ;
+        let average=(test1+test2+test3)/3 ;
+       average= Math.ceil(average);
+
+       if (average >30){
+        alert("You passed this semester");
+       }
+
+       else if (average <30){
+        alert("You failed this semester");
+       }
+
+        alert (
+            "The biggest score is: " + max +"\n"+
+            "The test results in acending order: "+middle+"\n"+
+            "The average is: "+average+ "\n"
+             );
+    
+    </script>
+    
+</body>
+</html>

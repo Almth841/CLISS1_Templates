@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let user=prompt("What is the name of the basketball player");
+        let game1=parseFloat(prompt("How many points did he score on the first game"));
+        let game2=parseFloat(prompt("How many points did he score on the second game"));
+        let game3=parseFloat(prompt("How many points did he score on the third game"));
+
+        let sum=(game1+game2+game3);
+        let average=(game1+game2+game3) /3;
+        let max=Math.max(game1,game2,game3);
+        let min=Math.min(game1,game2,game3);
+
+        alert(
+            "Statistics for "+user+" in the last 3 games: "+"\n"+
+            "Sum of the points = "+ sum+"\n"+
+            "Average points = "+ average+"\n"+
+            "Min points = "+min+"\n"+ 
+            "Max points = "+max+"\n"
+
+        );
+    </script>
+    
+</body>
+</html>

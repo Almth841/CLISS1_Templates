@@ -25,11 +25,27 @@
         document.getElementById("loginButton").addEventListener("click", userLogin)
 
         //here should the constants for username and password be declared
+        
 
         function userLogin ()
         {
             //write here your function when the user wants to login in
             //...
+
+            const username=document.getElementById("userNameField").value
+            const password=document.getElementById("passwordField").value
+
+            let userprompt=prompt("Give me the username form this website");
+            let passprompt=prompt("Give me the password for this website");
+
+        if (userprompt== username   && passprompt== password ){
+            alert("The corresponding data for this website is correct ! ")
+        }
+
+        else (
+            alert("The corresponding data for this website is incorrect ! ")
+
+        )
     }
         </script>
     </body>

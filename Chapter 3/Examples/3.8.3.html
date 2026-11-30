@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let filesize=Number(prompt("What is the size of your file in Mb"));
+        let  speed=Number(prompt("Give me your download speed in MBit/s?"));
+
+        let downloadTime=(filesize * 8) / speed;
+
+        alert("The remaining download time is " + downloadTime + " seconds.");
+    </script>
+    
+</body>
+</html>
