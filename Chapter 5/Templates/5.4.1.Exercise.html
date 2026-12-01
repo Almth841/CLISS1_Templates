@@ -32,12 +32,11 @@
             //write here your function when the user wants to login in
             //...
 
-            const username=document.getElementById("userNameField").value
-            const password=document.getElementById("passwordField").value
+            const username="thomas"
+            const password="123"
 
-            let userprompt=prompt("Give me the username form this website");
-            let passprompt=prompt("Give me the password for this website");
-
+            let userprompt=document.getElementById("userNameField").value
+            let passprompt=document.getElementById("passwordField").value
         if (userprompt== username   && passprompt== password ){
             alert("The corresponding data for this website is correct ! ")
         }

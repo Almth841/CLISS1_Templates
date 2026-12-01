@@ -21,7 +21,13 @@
         document.getElementById("checkBtn").addEventListener("click", check);
 
         //store item names in variables
-
+        const stuff ={
+            "SSD 1TB": 140,
+            "HDD 2TB": 54,
+            "Xbox One X 1TB": 475,
+            "iPhone 12 64GB" :868,
+            "HDMI cable": 6.93
+        }
         //store item prices in variables
 
 
@@ -29,6 +35,12 @@
             //get the value out of the input field
             let scannedItem=document.getElementById("inputItem").value;  
             //check if the item exists and output the price of the item
+            if(stuff[scannedItem] !== undefined) {
+                document.getElementById("outputText").innerHTML ="The price of " + scannedItem + " is " + stuff[scannedItem] + " $ ";
+            }
+            else{
+                document.getElementById("outputText").innerHTML="Error: Item not found !"
+            }
         }
 
     </script>

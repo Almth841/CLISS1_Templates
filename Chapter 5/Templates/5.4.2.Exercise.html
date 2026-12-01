@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang=en>
+    <head>
+        <title>
+            Exercise 5.4.2 File download
+        </title>
+        <meta charset="UTF-8">
+    </head>
+    
+    <body>
+        <p id="paragraph">
+            Here will be displayed the remaing download time in seconds.
+
+        </p>
+        <script>
+        "use strict";
+        //get the file size and download speed
+        let file=parseInt(prompt("What is the size of the file in MB "));
+        let speed=parseFloat(prompt("What is the speed of the current download "));
+
+        let downloadspeed=(file * 8)/speed;
+
+        if (downloadspeed < 60){
+            document.getElementById("paragraph").style.color="green"
+            document.getElementById("paragraph").innerHTML=downloadspeed+" seconds "
+        }
+
+        else {
+             document.getElementById("paragraph").style.color="blue"
+            document.getElementById("paragraph").innerHTML=downloadspeed+" seconds "
+        }
+
+
+        
+        //Note 1byte=8bit 
+        
+        </script>
+    </body>
+</html>
